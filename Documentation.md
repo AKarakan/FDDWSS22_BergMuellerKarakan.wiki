@@ -1,10 +1,14 @@
-# Teil I: Erste Ideen und Projektentscheidungen
+# Einleitung 
+
+Dies ist die Dokumentation der Projektarbeit im Modul "Frameworks, Daten und Dienste im Web" (FDDW) im Rahmen des Schwerpunktbereichs "Web Development". Im Folgenden sollen die Arbeitsschritte und Tätigkeiten, die im laufe der Projektarbeit durchlaufen wurden beschrieben werden, um die Arbeit am Projekt nachvollziehbar darzustellen.
+
+***
+
+# Teil I: Themenfindung
 
 ## 1. Erste Projektideen
 
-Dies ist das Repository für die Projektarbeit im Modul "Frameworks, Daten und Dienste im Web" (FDDW) im Rahmen des Schwerpunktbereichs "Web Development". Alle Inhalte bezüglich der Konzeption und Umsetzung werden hier hochgeladen.
-
-Die Zielsetzung des Projekts lautet wie folgt:
+Die Zielsetzung des Projekts gemäß den Vorgaben des Moduls lautet wie folgt:
 
 * Anwendung die in Microservices / Komponenten aufgeteilt ist
 * Asynchrone Kommunikation zwischen Microservices (bspw. durch Events)
@@ -15,35 +19,45 @@ Die Zielsetzung des Projekts lautet wie folgt:
 * Betriebskonzept
 * Dokumentation und Nachvollziehbarkeit in GitHub
 
-
-***
-
+Entsprechend diesen Anforderungen galt es nun, ein Konzept auszuarbeiten, das diese erfüllt. Hierfür war zunächst eine passende Domäne gesucht, für die zwei unserer Ideen im folgenden aufgelistet und auf die Modulanforderungen überprüft und Möglichkeiten der Umsetzung evaluiert werden sollen.
 
 ### 1.1 Karten- oder Würfelspiel
 
 Ein Multiplayer-Spiel, das auf einem bereits bestehenden Karten oder Würfelspiel basiert.
 
-* Microservices / Komponenten: einzelne Spieler*innen, "Spieltisch" (also Spielbrett/Kartenstapel/etc.; können je nach Granularität ggf. auch als einzelne Komponenten umgesetzt werden)
-* Asynchrone Kommunikation: rundenbasierte Spielprinzip oder in Echtzeit
-* Externer (offener) Datendienst: _Ein externes Login-System, welches ein schon bestehenden Account in dem jeweiligen System, für unseren zur verfügung stellt. (Ory, OpenIAM, Google, Apache Syncope, Twitter, etc.)_
+* **Microservices / Komponenten:** einzelne Spieler*innen, "Spieltisch" (also Spielbrett/Kartenstapel/etc.; können je nach Granularität ggf. auch als einzelne Komponenten umgesetzt werden)
+* **Asynchrone Kommunikation:** rundenbasierte Spielprinzip oder in Echtzeit
+* **Externer (offener) Datendienst:** _Ein externes Login-System, welches ein schon bestehenden Account in dem jeweiligen System, für unseren zur verfügung stellt. (Ory, OpenIAM, Google, Apache Syncope, Twitter, etc.)_
 
 ### 1.2 Chatsystem
 
 Ein Chatraum pro Spielraum, in denen sich die Chat-Teilnehmer anmelden und Nachrichten austauschen können.
 
-* Microservices / Komponenten: Chat-Teilnehmer*innen, Chatraum, ggf. Spielreaktionen, ggf. Chatbefehle
-* Asynchrone Kommunikation: ein event beim Senden, ein event beim Empfangen
-* Externer (offener) Datendienst: Fosscord, oder Eigenbau mit socket.io
+* **Microservices / Komponenten:** Chat-Teilnehmer*innen, Chatraum, ggf. Spielreaktionen, ggf. Chatbefehle
+* **Asynchrone Kommunikation:** ein event beim Senden, ein event beim Empfangen
+* **Externer (offener) Datendienst:** Fosscord, oder Eigenbau mit socket.io
 
 
 ***
 
 
-## 2. Auspezifizierung der Ideen & Konzeption
+## 2. Ausspezifizierung der Ideen & Konzeption
 
 ### 2.1 Auswahl des Spiels
 
-Für das Auswahl des betreffenden Spiels haben wir uns in der weiteren Konzeption für das Würfelspiel "Mäxchen" entschieden, da es sowohl eine einfache Spielmechanik mit klaren Regeln aufweist und darüber hinaus von der Interaktion der Spieler lebt, wodurch der geplante Chat auch im Spiel selbst an Bedeutung gewinnt. ( [Eine kleine Erkärung zum Spiel.](https://www.abenteuerfreundschaft.de/wuerfelspiel-maexchen/) )
+Für das Auswahl des betreffenden Spiels wurde in der weiteren Konzeption das Würfelspiel "Mäxchen" gewählt, da es sowohl eine einfache Spielmechanik mit klaren Regeln aufweist und darüber hinaus von der Interaktion der Spieler lebt, wodurch der geplante Chat auch im Spiel selbst an Bedeutung gewinnt. 
+
+### 2.2 Erläuterung der Spielregeln
+
+**Spielprinzip**
+Gespielt wird das Spiel mit zwei Würfeln und einer Spielerzahl die im besten Fall aus drei oder mehr Spieler:innen besteht (ein Partie mit nur zwei Spieler:innen ist jedoch auch prinzipiell möglich). Ziel ist es bei jedem Wurf, einen höheren Wert zu erzielen, als die/der Spieler:in zuvor. Da verdeckt gewürfelt wird, kann die/der Würfelnde entweder die Wahrheit sagen, oder sofern sein Ergebnis zu niedrig ist, lügen. Die/der nächste Spieler:in entscheidet, ob sie/er die Würfelzahl glaubt und ohne einen Blick unter den Würfelbecher zu werfen weiter würfelt, oder nicht. Wer beim Lügen enttarnt wird, oder eine:n Mitspieler:in fälschlicherweise der Lüge bezichtigt, scheidet aus der Runde aus. 
+
+**Wertung der Würfelzahlen** 
+Jede Augenkombination hat einen festen Wert, der dadurch bestimmt wird, dass die höhere Zahl die Zehner-, die niedrigere die Einer-Komponente darstellt. Wird also eine **6** und eine **2** gewürfelt, ist dies eine **62**; wird eine **2** und eine **3** gewürfelt, eine **32** und so weiter. Die niedrigsten Werte haben die Zahlen 32 bis 65, sofern die beiden Würfelzahlen unterschiedlich sind und aufsteigend entsprechend ihrem Zahlenwert; gefolgt von 1er-Pasch (1 1) bis 6er-Pasch (6 6), ebenfalls aufsteigend entsprechend dem Zahlenwert. Ein Sonderfall ist das sogenannte Mäxchen (Würfelkombination: 2 1). 
+
+### 2.3 Der Chat 
+
+Der Chat stellt hier einen Knotenpunkt dar, da er sowohl als Kommunikationsplattform für die Spielenden, als auch als Ausgabe für alle offen gespielten Aktionen dient. Der Chat sollte also der Art gestaltet sein, dass Textnachrichten der Spieler:innen visuell von den Spielaktionen abgehoben werden. Je nach weiterer Konzeption sollte es auch möglich sein, individuelle Nachrichten an einzelne Spieler:innen auszugeben, sowie Chat-Eingaben nicht als Nachrichten, sondern als Spielaktionen zu interpretieren.
 
 ***
 
