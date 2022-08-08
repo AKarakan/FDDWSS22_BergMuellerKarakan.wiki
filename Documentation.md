@@ -17,7 +17,9 @@ Die Zielsetzung des Projekts lautet wie folgt:
 * Betriebskonzept
 * Dokumentation und Nachvollziehbarkeit in GitHub
 
+
 ***
+
 
 ### Bisherige Projektideen
 
@@ -37,8 +39,9 @@ Ein Chatraum pro Spielraum, in denen sich die Chat-Teilnehmer anmelden und Nachr
 * Asynchrone Kommunikation: ein event beim Senden, ein event beim Empfangen
 * Externer (offener) Datendienst: Fosscord, oder Eigenbau mit socket.io
 
+
 ***
-***
+
 
 ## Auspezifizierung der Ideen & Konzeption
 
