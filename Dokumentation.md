@@ -68,11 +68,13 @@ Wie zuvor beschrieben repräsentiert der Chat nicht nur die Kommunikation zwisch
 ### 3.1 Interaktion nur über den Chat
 
 Die Interaktion könnte beispielsweise nur über den Chat stattfinden, indem normale Nachrichten zum Zwecke der Konversation einfach nur als Text eingegeben werden, während Spielaktionen über feste Kommandos, angeführt von einem "/" ausgeführt werden.
+
 ![Skizze des Layouts bei reiner Chatsteuerung](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/frontend-layout_01.png)
 
 ### 3.2 Interaktion über zwei separate Bereiche
 
 Alternativ könnte die Ausgabe der Spielaktionen weiterhin über den Chat erfolgen, Eingabeaufforderungen und Aktionen jedoch in einen sparaten Bereich ausgelagert und über andere Interaktionselemente realisiert werden.
+
 ![Skizze des Layouts bei Steuerung in separatem Bereich](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/frontend-layout_02.png)
 
 ***
