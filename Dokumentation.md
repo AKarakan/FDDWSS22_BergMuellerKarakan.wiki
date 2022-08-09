@@ -81,10 +81,3 @@ Alternativ könnte die Ausgabe der Spielaktionen weiterhin über den Chat erfolg
 
 Für die/den Spieler:in muss ersichtlich sein, welche Aktionen zum aktuellen Zeitpunkt möglich sind (hier durch Ausgrauen entsprechender Bereiche umgesetzt), d.h. es muss eine Aktualisierung der angezeigten Informationen stattfinden, sobald sich der Status eines Objekts ändert. Dasselbe gilt auch für den Spielstand.
 
-***
-
-**Projektteam:**
-
-* Anton Berg
-* Abdurrahman Karakan
-* Yasha Müller
