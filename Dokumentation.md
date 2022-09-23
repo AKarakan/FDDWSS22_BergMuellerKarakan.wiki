@@ -114,6 +114,16 @@ Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechen
 
 #### 4.2.2. Code
 
+### 4.3. Google Login (extern)
+
+#### 4.3.1. Beschreibung
+
+Der Google Login Service ist dafür zuständig, dass sich die Spieler:innen mit ihrem Google Konto einloggen können. Der in dem Konto angegebene Vorname wird automatisch als Spielername im Chat verwendet. Es gibt bislang keine alternative Möglichkeit, sich auf dem System anzumelden.
+
+#### 4.3.2. Code
+
+---
+
 # Teil III: Anleitung
 
 ## x.x.x. Befehle für Spielaktionen
