@@ -116,7 +116,7 @@ Yasha Müller | ≈ 40% | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 
 Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
 Abdurrahman Karakan | ≈ 70% | Programmierung (≈ 90%)
-Yasha Müller | ≈ 30 | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 10%)
+Yasha Müller | ≈ 30 | Struktur (≈ 100%), Programmierung (≈ 10%)
 
 ### Login & Datenbank
 Name | Gesamtanteil | Tätigkeiten
@@ -128,6 +128,6 @@ Anton Berg | 100% | komplette Implementierung
 ### Dokumentation
 Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
-Yasha Müller | ≈ 70% | Niederschrift, Abbildungen, Formatierung
-Abdurrahman Karakan: | ≈ 15% | Notizen, Abbildungen
+Yasha Müller | ≈ 70% | Niederschrift, Abbildungen (Abb.1, Abb.2), Formatierung
+Abdurrahman Karakan: | ≈ 15% | Notizen, Abbildungen (Abb.3)
 Anton Berg | ≈ 15% | Notizen, Niederschrift 
