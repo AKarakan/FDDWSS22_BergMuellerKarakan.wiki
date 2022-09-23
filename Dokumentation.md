@@ -94,4 +94,24 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 ### 4.1. Das Chatsystem
 
 #### 4.1.1. Beschreibung
-Über das Chatsystem führen die Spieler:innen all ihre Aktionen innerhalb des Spiels durch, was sowohl die reine Kommunikation mit Mitspieler:innen, als auch solche Aktionen, die das Spielgeschehen betreffen, beinhaltet. Dies bedeutet, Spieler:innen, die eine Spielaktion durchführen wollen, verwenden hierzu ebenfalls das Chatfenster, indem sie bestimmte, festgelegte Befehle eingeben.
+Über das Chatsystem führen die Spieler:innen all ihre Aktionen innerhalb des Spiels durch, was sowohl die reine Kommunikation mit Mitspieler:innen, als auch solche Aktionen, die das Spielgeschehen betreffen, beinhaltet. Dies bedeutet, Spieler:innen, die eine Spielaktion durchführen wollen, verwenden hierzu ebenfalls das Chatfenster, indem sie bestimmte, festgelegte Befehle eingeben. 
+
+# Anhang I: Arbeitsmatrix
+
+## Praktische Umsetzung 
+
+**Game**
+| Abdurrahman Karakan | 60% | |
+| Yasha Müller | 40% | Pseudocode & Struktur (), Programmierung|
+
+**Chat**
+Abdurrahman Karakan:
+Yasha Müller: 
+
+**Login & Datenbank**
+Anton Berg: 100% 
+
+**Dokumentation**
+Yasha Müller: 70%
+Abdurrahman Karakan: 
+Anton Berg:
