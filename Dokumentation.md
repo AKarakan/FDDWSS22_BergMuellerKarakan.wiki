@@ -103,17 +103,23 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 ### Game
 Name | Anteil | Tätigkeiten
 -------- | -------- | --------
-Abdurrahman Karakan | ≈ 60% | Programmierung (80%)
-Yasha Müller | ≈ 40% | Pseudocode & Struktur (100%), Programmierung (20%)|
+Abdurrahman Karakan | ≈ 60% | Programmierung (≈ 80%)
+Yasha Müller | ≈ 40% | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 20%)|
 
 ### Chat
-Abdurrahman Karakan:
-Yasha Müller: 
+Name | Anteil | Tätigkeiten
+-------- | -------- | --------
+Abdurrahman Karakan | ≈ 70% | Programmierung (≈ 90%)
+Yasha Müller | ≈ 30 | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 10%)
 
-**Login & Datenbank**
-Anton Berg: 100% 
+### Login & Datenbank
+Name | Anteil | Tätigkeiten
+-------- | -------- | --------
+Anton Berg | 100% | komplette Implementierung
 
-**Dokumentation**
-Yasha Müller: 70%
-Abdurrahman Karakan: 
-Anton Berg:
+### Dokumentation
+Name | Anteil | Tätigkeiten
+-------- | -------- | --------
+Yasha Müller | ≈ 70% | Niederschrift, Abbildungen, Formatierung
+Abdurrahman Karakan: | ≈ 15% | Notizen, Abbildungen
+Anton Berg | ≈ 15% | Notizen, Niederschrift 
