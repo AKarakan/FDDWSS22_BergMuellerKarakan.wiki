@@ -103,8 +103,8 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 ### Game
 Name | Anteil | Tätigkeiten
 -------- | -------- | --------
-Abdurrahman Karakan | 60% | Programmierung (80%)
-Yasha Müller | 40% | Pseudocode & Struktur (100%), Programmierung (20%)|
+Abdurrahman Karakan | ≈ 60% | Programmierung (80%)
+Yasha Müller | ≈ 40% | Pseudocode & Struktur (100%), Programmierung (20%)|
 
 ### Chat
 Abdurrahman Karakan:
