@@ -99,7 +99,7 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 ---
 
 # Anhang I: Arbeitsmatrix
-**Hinweis:** Die Tätigkeiten innerhalb der Aufgabenfelder waren unterschiedlich aufwändig. Der Gesamtanteil ergibt sich aus der geschätzten Gewichtung der Tätigkeiten.
+_**Hinweis:** Die Tätigkeiten innerhalb der Aufgabenfelder waren unterschiedlich aufwändig. Der Gesamtanteil ergibt sich aus der geschätzten Gewichtung der Tätigkeiten._
 
 ## A1.1: Themenfindung und Konzeption
 Zur Themenfindung und ersten Projektentwürfen wurden Teammeetings abgehalten, bei denen sich alle Teammitglieder in gleichem Maße beteiligten.
