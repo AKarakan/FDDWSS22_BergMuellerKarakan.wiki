@@ -110,7 +110,10 @@ Aktion | Befehl| Parameter
 -------- | -------- | --------
 Spiel starten | `/start` | -
 Würfeln | `/wuerfeln` | - 
-Würfelzahl behaupten | `/behaupten <Paramter>` | 31, 32, 41, ..., 55, 66, 21
+Würfelzahl behaupten | `/behaupten <Parameter>` | 31, 32, 41, ..., 55, 66, 21
+Behauptung anzweifeln | `/challenge` | - 
+Punkte aller Spieler:innen anzeigen | `/aktPunkte` | - 
+
 
 
 
