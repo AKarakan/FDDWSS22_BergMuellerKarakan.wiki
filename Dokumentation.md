@@ -72,7 +72,7 @@ Wie zuvor beschrieben repräsentiert der Chat nicht nur die Kommunikation zwisch
 Die Interaktion könnte beispielsweise nur über den Chat stattfinden, indem normale Nachrichten zum Zwecke der Konversation einfach nur als Text eingegeben werden, während Spielaktionen über feste Kommandos, angeführt durch ein "/" ausgeführt werden. Eingabeaufforderungen, Feedback zu einer Spielaktion, Informationen über den aktuellen Spielstand oder Fehlermeldungen werden über das Chatfenster wiedergegeben und visuell vom Konversationstext abgehoben.
 
 ![Skizze des Layouts bei reiner Chatsteuerung](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/frontend-layout_01.png)
-> Abb.1: Layout bei reiner Chatsteuerung
+_Abb.1: Layout bei reiner Chatsteuerung_
 
 Hierbei wird die Ausgabe der entsprechenden Informationen durch Aktionen der/des Spieler:in initiiert und nur angezeigt, wenn der zugrundeliegende Befehl ausgeführt wurde. Der Punktestand einer/einer Spieler:in wird also nur angezeigt, wenn er durch den Befehl angefordert wird.
 
@@ -98,6 +98,7 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 #### 4.1.1. Beschreibung
 Über das Chatsystem führen die Spieler:innen all ihre Aktionen innerhalb des Spiels durch, was sowohl die reine Kommunikation mit Mitspieler:innen, als auch solche Aktionen, die das Spielgeschehen betreffen, beinhaltet. Dies bedeutet, Spieler:innen, die eine Spielaktion durchführen wollen, verwenden hierzu ebenfalls das Chatfenster, indem sie bestimmte, festgelegte Befehle eingeben. Diese folgen im Allgemeinen der Syntax:
 `/<Befehl> <Parameter>`
+Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im "Game"-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist. Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.
 
 ---
 
@@ -134,3 +135,9 @@ Name | Gesamtanteil | Tätigkeiten
 Yasha Müller | ≈ 70% | Niederschrift, Abbildungen (Abb.1, Abb.2), Formatierung
 Abdurrahman Karakan: | ≈ 15% | Notizen, Abbildungen (Abb.3)
 Anton Berg | ≈ 15% | Notizen, Niederschrift 
+
+# Anhang II: Buglist
+
+In der folgenden Liste werden die Bugs aufgeführt, die bisher entdeckt, aber noch nicht gefixt werden konnten.
+* **Chatsystem:** Befehle, die nicht korrekt geschrieben oder angewendet werden, werden nicht als solche erkannt und als Chatnachricht ausgegeben, anstatt der/dem Nutzer:in eine Rückmeldung über die fehlerhafte Eingabe zu geben.
+* **Chatsystem:** Illegale (nicht den Spielregeln entsprechende) Aktionen sind ausführbar, solange der Spieler an der Reihe ist. 
