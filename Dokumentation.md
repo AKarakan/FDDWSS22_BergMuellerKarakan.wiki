@@ -169,5 +169,5 @@ Anton Berg | ≈ 15% | Notizen, Niederschrift
 In der folgenden Liste werden die Bugs aufgeführt, die bisher entdeckt, aber noch nicht gefixt werden konnten.
 * **Chatsystem:** Befehle, die nicht korrekt geschrieben oder angewendet werden, werden nicht als solche erkannt und als Chatnachricht ausgegeben, anstatt der/dem Nutzer:in eine Rückmeldung über die fehlerhafte Eingabe zu geben.
 * **Chatsystem:** Illegale (nicht den Spielregeln entsprechende) Aktionen sind ausführbar, solange die/der Spieler:in gerade an der Reihe ist.
-** Spieler:innen können den Befehl `/challenge` ausführen, nachdem sie bereits gewürfelt haben.
-** Der Befehl `/behaupten` nimmt momentan noch jeden beliebigen Integer-Wert entgegen.
+  * Spieler:innen können den Befehl `/challenge` ausführen, nachdem sie bereits gewürfelt haben.
+  * Der Befehl `/behaupten` nimmt momentan noch jeden beliebigen Integer-Wert entgegen.
