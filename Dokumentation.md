@@ -101,7 +101,7 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 ## Praktische Umsetzung 
 
 **Game**
-Spalte 1 | Spalte 2 | Spalte 3
+
 -------- | -------- | --------
 Abdurrahman Karakan | 60% | 
 Yasha Müller | 40% | Pseudocode & Struktur (), Programmierung|
