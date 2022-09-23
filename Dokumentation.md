@@ -87,4 +87,9 @@ Für die/den Spieler:in muss ersichtlich sein, welche Aktionen zum aktuellen Zei
 
 # Teil II: Umsetzung und Code
 
-===
+## 4. Aufteilung in Microservices
+
+Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier untereinander kommunizierende Services unterteilen, die jeweils für eine Funktion des Gesamtsystems verantwortlich sind. Das Spiel selbst besteht aus einem Chatsystem, sowie dem virtuellen Spieltisch, die beide jeweils ein Teilsystem darstellen. Die Datenverwaltung und der Login werden über extern eingebundene Services realisiert. Im Folgenen sollen die vier Services genauer beschrieben werden.
+
+### 4.1. Das Chatsystem
+
