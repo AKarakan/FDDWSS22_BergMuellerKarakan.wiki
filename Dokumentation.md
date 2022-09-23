@@ -102,17 +102,17 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 
 Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im "Game"-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist (siehe auch: [Buglist](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#anhang-ii-buglist)). Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.  
 
-### 4.1.2. Code
+#### 4.1.2. Code
 
 
 
-## 4.2. Game
+### 4.2. Game
 
-### 4.2.1. Beschreibung
+#### 4.2.1. Beschreibung
 
 Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechenden Funktionen angelegt, die über die Befehle aus dem Chatsystem aufgerufen werden können. Der Game-Service ist also für die Verarbeitung aller spielbezogenen Daten zuständig.
 
-### 4.2.2. Code
+#### 4.2.2. Code
 
 # Teil III: Anleitung
 
