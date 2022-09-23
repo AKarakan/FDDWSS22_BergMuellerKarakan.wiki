@@ -72,7 +72,7 @@ Wie zuvor beschrieben repräsentiert der Chat nicht nur die Kommunikation zwisch
 Die Interaktion könnte beispielsweise nur über den Chat stattfinden, indem normale Nachrichten zum Zwecke der Konversation einfach nur als Text eingegeben werden, während Spielaktionen über feste Kommandos, angeführt durch ein "/" ausgeführt werden. Eingabeaufforderungen, Feedback zu einer Spielaktion, Informationen über den aktuellen Spielstand oder Fehlermeldungen werden über das Chatfenster wiedergegeben und visuell vom Konversationstext abgehoben.
 
 ![Skizze des Layouts bei reiner Chatsteuerung](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/frontend-layout_01.png)
-_Abb.1: Layout bei reiner Chatsteuerung_
+_Abb.1: Beispiellayout bei reiner Chatsteuerung_
 
 Hierbei wird die Ausgabe der entsprechenden Informationen durch Aktionen der/des Spieler:in initiiert und nur angezeigt, wenn der zugrundeliegende Befehl ausgeführt wurde. Der Punktestand einer/einer Spieler:in wird also nur angezeigt, wenn er durch den Befehl angefordert wird.
 
@@ -81,7 +81,7 @@ Hierbei wird die Ausgabe der entsprechenden Informationen durch Aktionen der/des
 Alternativ könnte die Ausgabe der Spielaktionen weiterhin über den Chat erfolgen, Eingabeaufforderungen und Aktionen jedoch in einen sparaten Bereich ausgelagert und über andere Interaktionselemente realisiert werden. Nur Feedback über eigene oder gegnerische Spielzüge, sowie Fehlermeldungen werden, visuell vom Konversationstext abgehoben, in der Chatausgabe angezeigt. Eingabeaufforderungen und Spielstandsinformationen werden im separaten Bereich angegeben.
 
 ![Skizze des Layouts bei Steuerung in separatem Bereich](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/frontend-layout_02.png)
-_Abb.2: Layout bei Steuerung in separatem Bereich_
+_Abb.2: Beispiellayout bei Steuerung in separatem Bereich_
 
 Für die/den Spieler:in muss ersichtlich sein, welche Aktionen zum aktuellen Zeitpunkt möglich sind (hier durch Ausgrauen entsprechender Bereiche umgesetzt), d.h. es muss eine Aktualisierung der angezeigten Informationen stattfinden, sobald sich der Status eines Objekts ändert. Dasselbe gilt auch für den Spielstand.
 
@@ -102,6 +102,18 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 
 Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im "Game"-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist (siehe auch: [Buglist](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#anhang-ii-buglist)). Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.  
 
+### 4.1.2. Code
+
+
+
+## 4.2. Game
+
+### 4.2.1. Beschreibung
+
+Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechenden Funktionen angelegt, die über die Befehle aus dem Chatsystem aufgerufen werden können. Der Game-Service ist also für die Verarbeitung aller spielbezogenen Daten zuständig.
+
+### 4.2.2. Code
+
 # Teil III: Anleitung
 
 ## x.x.x. Befehle für Spielaktionen
@@ -113,9 +125,6 @@ Würfeln | `/wuerfeln` | -
 Würfelzahl behaupten | `/behaupten <Parameter>` | 31, 32, 41, ..., 55, 66, 21
 Behauptung anzweifeln | `/challenge` | - 
 Punkte aller Spieler:innen anzeigen | `/aktPunkte` | - 
-
-
-
 
 ---
 
