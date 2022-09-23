@@ -101,24 +101,24 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 ## Praktische Umsetzung 
 
 ### Game
-Name | Anteil | Tätigkeiten
+Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
 Abdurrahman Karakan | ≈ 60% | Programmierung (≈ 80%)
 Yasha Müller | ≈ 40% | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 20%)|
 
 ### Chat
-Name | Anteil | Tätigkeiten
+Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
 Abdurrahman Karakan | ≈ 70% | Programmierung (≈ 90%)
 Yasha Müller | ≈ 30 | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 10%)
 
 ### Login & Datenbank
-Name | Anteil | Tätigkeiten
+Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
 Anton Berg | 100% | komplette Implementierung
 
 ### Dokumentation
-Name | Anteil | Tätigkeiten
+Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
 Yasha Müller | ≈ 70% | Niederschrift, Abbildungen, Formatierung
 Abdurrahman Karakan: | ≈ 15% | Notizen, Abbildungen
