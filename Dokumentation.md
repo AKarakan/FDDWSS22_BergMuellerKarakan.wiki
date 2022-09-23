@@ -110,7 +110,7 @@ Aktion | Befehl| Parameter
 -------- | -------- | --------
 Spiel starten | `/start` | -
 Würfeln | `/wuerfeln` | - 
-Würfelzahl behaupten | `/behaupten <Paramter>` | 31, 32, 41, 42, 43, 51, 52, 53, 54, 61, 62, 63, 64, 65, 11, 22, 33, 44, 55, 66, 21
+Würfelzahl behaupten | `/behaupten <Paramter>` | 31, 32, 41, ..., 55, 66, 21
 
 
 
