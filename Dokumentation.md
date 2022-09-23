@@ -97,6 +97,10 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 Über das Chatsystem führen die Spieler:innen all ihre Aktionen innerhalb des Spiels durch, was sowohl die reine Kommunikation mit Mitspieler:innen, als auch solche Aktionen, die das Spielgeschehen betreffen, beinhaltet. Dies bedeutet, Spieler:innen, die eine Spielaktion durchführen wollen, verwenden hierzu ebenfalls das Chatfenster, indem sie bestimmte, festgelegte Befehle eingeben. 
 
 # Anhang I: Arbeitsmatrix
+**Hinweis:** Die Tätigkeiten innerhalb der Aufgabenfelder waren unterschiedlich aufwändig. Der Gesamtanteil ergibt sich aus der geschätzten Gewichtung der Tätigkeiten.
+
+## Themenfindung und Konzeption
+Zur Themenfindung und ersten Projektentwürfen wurden Teammeetings abgehalten, bei denen sich alle Teammitglieder in gleichem Maße beteiligten.
 
 ## Praktische Umsetzung 
 
@@ -116,6 +120,8 @@ Yasha Müller | ≈ 30 | Pseudocode & Struktur (≈ 100%), Programmierung (≈ 1
 Name | Gesamtanteil | Tätigkeiten
 -------- | -------- | --------
 Anton Berg | 100% | komplette Implementierung
+
+## Verschriftlichung
 
 ### Dokumentation
 Name | Gesamtanteil | Tätigkeiten
