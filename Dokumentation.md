@@ -217,3 +217,4 @@ In der folgenden Liste werden die Bugs aufgeführt, die bisher entdeckt, aber no
 * **Chatsystem:** Illegale (nicht den Spielregeln entsprechende) Aktionen sind ausführbar, solange die/der Spieler:in gerade an der Reihe ist.
   * Spieler:innen können den Befehl `/challenge` ausführen, nachdem sie bereits gewürfelt haben.
   * Der Befehl `/behaupten` nimmt momentan noch jeden beliebigen Integer-Wert entgegen.
+  * Wird der Befehl `/aktStand` aufgerufen, bevor das Spiel gestartet wurde, stürzt das Spiel ab.
