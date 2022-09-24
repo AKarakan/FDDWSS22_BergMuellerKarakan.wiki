@@ -102,6 +102,8 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 
 Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im Game-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist (siehe auch: [Buglist](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#anhang-ii-buglist)). Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.  
 
+In der Anleitung in Teil III findet sich eine [Liste aller Chatbefehle](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#7-befehle-f%C3%BCr-spielaktionen).
+
 #### 4.1.2 Code
 
 Der Chat-Service enthält drei wichtige Komponenten. Neben dem Datenbank-Model für das Nutzer:innen-Objekt in der [User.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Chat/models/User.js) und den [Views](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/tree/main/Chat/views), die das Frontend - hier wird bislang noch das Standard-Frontend von socket.io verwendet - wiedergeben, bildet die [chat.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Chat/chat.js), die die chatbezogenen Funktionalitäten umsetzt, das Herzstück des Services. Hier werden zunächst socket.io, express.js und mongoose implementiert und der Server gestartet. 
