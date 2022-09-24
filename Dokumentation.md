@@ -206,6 +206,8 @@ Yasha Müller | ≈ 70% | Niederschrift, Abbildungen (Abb.1, Abb.2), Formatierun
 Abdurrahman Karakan: | ≈ 15% | Notizen, Abbildungen (Abb.3)
 Anton Berg | ≈ 15% | Notizen, Niederschrift 
 
+Weitere Details zum Arbeitsprozess am Code finden sich in der [Commit History](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/commits/main).
+
 ---
 
 # Anhang II: Buglist
