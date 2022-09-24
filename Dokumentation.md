@@ -123,6 +123,14 @@ Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechen
 
 #### 4.2.2. Code
 
+* spieler.js: Userrepräsentation im Spiel (alle spielrelevanten Daten)
+* game.js:
+  * implemntiert express
+  * spielTisch Objekt als Herzstück
+    * alle wichtigen Funktionen und Werte bzgl Spielgeschehen
+    * anhand states: welcher Spieler ist dran?
+  * enthält Umsetzung der Spielfunktionen, die durch die Befehle aus chat.js aufgerufen werden.
+
 ### 4.3. Google Login (extern)
 
 #### 4.3.1. Beschreibung
