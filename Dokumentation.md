@@ -177,9 +177,7 @@ Interaktionen = REST (message-based)
 
 Um das Projekt verwenden zu können, bedarf es nur dreier einfacher Schritte:
 
-1. Fügt die env-Dateien unter folgenden Verzeichnissen ein:
-  * ./Chat
-  * ./GoogleLog/config
+1. Fügt die env-Dateien unter folgenden Verzeichnissen ein: `./Chat` und `./GoogleLog/config`
 2. Navigiert in der Konsole in das Projektverzeichnis und gebt den Befehl `docker-compose up --build` ein. 
 3. Ruft im Browser localhost:3005 auf. Ihr dürftet jetzt direkt zum Login-Fenster geleitet worden sein.
 
