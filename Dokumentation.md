@@ -93,18 +93,27 @@ Für die/den Spieler:in muss ersichtlich sein, welche Aktionen zum aktuellen Zei
 
 Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier untereinander kommunizierende Services unterteilen, die jeweils für eine Funktion des Gesamtsystems verantwortlich sind. Das Spiel selbst besteht aus einem Chatsystem, sowie dem virtuellen Spieltisch, die beide jeweils ein Teilsystem darstellen. Die Datenverwaltung und der Login werden über extern eingebundene Services realisiert. Im Folgenden sollen die vier Services genauer beschrieben werden.
 
-### 4.1. Das Chatsystem
+### 4.1 Das Chatsystem
 
-#### 4.1.1. Beschreibung
+#### 4.1.1 Beschreibung
 Über das Chatsystem führen die Spieler:innen all ihre Aktionen innerhalb des Spiels durch, was sowohl die reine Kommunikation mit Mitspieler:innen, als auch solche Aktionen, die das Spielgeschehen betreffen, beinhaltet. Dies bedeutet, Spieler:innen, die eine Spielaktion durchführen wollen, verwenden hierzu ebenfalls das Chatfenster, indem sie bestimmte, festgelegte Befehle eingeben. Diese folgen im Allgemeinen der Syntax:
 
 `/<Befehl> <Parameter>`
 
 Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im "Game"-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist (siehe auch: [Buglist](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#anhang-ii-buglist)). Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.  
 
-#### 4.1.2. Code
+#### 4.1.2 Code
 
-
+* model: schablone für das Nutzerobjekt in der DB (User.js)
+* views: Frontend (Standard socket.io-Frontend)
+* chat.js: 
+  * implementiert socket.io, express.js, mongoose
+  * überprüft, ob Spieler angemeldet
+    * if true (+ !spiel) => frontend
+    * elseif  false => Login
+    * else => redirect login
+  * chateingabe wird analysiert: Nachricht || befehl (welcher?)  
+  * ruft spieldaten auf
 
 ### 4.2. Game
 
