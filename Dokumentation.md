@@ -100,20 +100,17 @@ Im Großen und Ganzen lässt sich das System in seiner Umsetzung in vier unterei
 
 `/<Befehl> <Parameter>`
 
-Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im "Game"-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist (siehe auch: [Buglist](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#anhang-ii-buglist)). Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.  
+Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Chatnachricht im Chatfenster ausgegeben, sondern eine Funktion im Game-Service aufgerufen, die die damit verknüpfte Aktion durchführt. Voraussetzung hierzu ist, dass der entsprechende Spieler an der Reihe ist. Auf dem aktuellen Entwicklungsstand des Systems wird jedoch noch nicht nicht überprüft, ob die Aktion auch legal, also den Spielregeln entsprechend, ist (siehe auch: [Buglist](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#anhang-ii-buglist)). Es wird also, wie auch im realen Leben, zunächst noch davon ausgegangen, dass die Spieler:innen sich an die Spielregeln halten.  
 
 #### 4.1.2 Code
 
-* model: schablone für das Nutzerobjekt in der DB (User.js)
-* views: Frontend (Standard socket.io-Frontend)
-* chat.js: 
-  * implementiert socket.io, express.js, mongoose
-  * überprüft, ob Spieler angemeldet
-    * if true (+ !spiel) => frontend
-    * elseif  false => Login
-    * else => redirect login
-  * chateingabe wird analysiert: Nachricht || befehl (welcher?)  
-  * ruft spieldaten auf
+Der Chat-Service enthält drei wichtige Komponenten. Neben dem Datenbank-Model für das Nutzer:innen-Objekt in der "User.js" und den Views, die das Frontend - hier wird bislang noch das Standard-Frontend von socket.io verwendet - wiedergeben, bildet die "chat.js", die die chatbezogenen Funktionalitäten umsetzt, das Herzstück des Services. Hier werden zunächst socket.io, express.js und mongoose implementiert und der Server gestartet. 
+
+Auch die Überprüfung der Tatsache, ob ein:e Spieler:in angemeldet ist, oder nicht und eine entsprechende Reaktion werden in der chat.js geregelt. Trifft dies zu, so wird ihr/ihm das normale Frontend mit dem Chatsystem dargestellt. Ist sie/er jedoch noch nicht eingeloggt, oder es kam zu Fehlern beim Login, so wird sie/er zum Login weiter-, bzw. zurückgeleitet.
+
+Die letzte, aber nicht minder wichtige, Funktion der chat.js ist es, den Nachrichtenverkehr zwischen den Spieler:innen zu verwalten. Hierzu gehört neben dem Aufbereiten und Darstellen der schriftlichen Äußerungen, die allein dem Zwecke der Konversation dienen, auch das Erkennen und Analysieren von Befehlen zur Durchführung von Spielaktionen. Diese werden der REST-Architektur entsprechend in "GET-Befehle", "POST-Befehle" und "POSTPARAM-Befehle" (POST-Befehl mit zusätzlichen Parametern) unterteilt. Diese werden dann, wie im folggenden Beispiel dargestellt, über einen Promise an den Game-Service übermittelt und dort verarbeitet. 
+
+ 
 
 ### 4.2 Game
 
