@@ -189,6 +189,8 @@ Würfelzahl behaupten | `/behaupten <Parameter>` | 31, 32, 41, ..., 55, 66, 21
 Behauptung anzweifeln | `/challenge` | - 
 Punkte aller Spieler:innen anzeigen | `/aktPunkte` | - 
 
+Ein Sonderfall stellt der Befehl `/aktStand` dar, der alle aktuellen Werte, also Würfelzahlen und Spielerstatus, des Spieltischs zurückgibt. Dieser Befehl ist lediglich für debug-Zwecke gedacht und nicht für die Verwendugn im Spiel vorgesehen.
+
 ---
 
 # Anhang I: Arbeitsmatrix
