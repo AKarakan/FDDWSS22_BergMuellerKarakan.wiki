@@ -115,13 +115,13 @@ Wird ein Befehl korrekt eingegeben, wird er als solcher erkannt und nicht als Ch
   * chateingabe wird analysiert: Nachricht || befehl (welcher?)  
   * ruft spieldaten auf
 
-### 4.2. Game
+### 4.2 Game
 
-#### 4.2.1. Beschreibung
+#### 4.2.1 Beschreibung
 
 Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechenden Funktionen angelegt, die über die Befehle aus dem Chatsystem aufgerufen werden können. Der Game-Service ist also für die Verarbeitung aller spielbezogenen Daten zuständig.
 
-#### 4.2.2. Code
+#### 4.2.2 Code
 
 * spieler.js: Userrepräsentation im Spiel (alle spielrelevanten Daten)
 * game.js:
@@ -131,19 +131,36 @@ Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechen
     * anhand states: welcher Spieler ist dran?
   * enthält Umsetzung der Spielfunktionen, die durch die Befehle aus chat.js aufgerufen werden.
 
-### 4.3. Google Login (extern)
+### 4.3 Google Login (extern)
 
-#### 4.3.1. Beschreibung
+#### 4.3.1 Beschreibung
 
 Der Google Login Service ist dafür zuständig, dass sich die Spieler:innen mit ihrem Google Konto einloggen können. Der in dem Konto angegebene Vorname wird automatisch als Spielername im Chat verwendet. Es gibt bislang keine alternative Möglichkeit, sich auf dem System anzumelden.
 
-#### 4.3.2. Code
+#### 4.3.2 Code
+
+## 5. Kommunikation
+
+chat = socket
+Interaktionen = REST (message-based)
+
++ Abb.3 von Abdu
+
+(Abbildung beschreiben)
 
 ---
 
 # Teil III: Anleitung
 
-## x.x.x. Befehle für Spielaktionen
+## 6. Installation & Start
+
+* env-Dateien einfügen
+  * ./Chat
+  * :/GoogleLog/config
+* befehl "docker-compose up --build"
+* localhost:3005 aufrufen
+
+## 7. Befehle für Spielaktionen
 
 Aktion | Befehl| Parameter 
 -------- | -------- | --------
