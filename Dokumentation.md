@@ -110,7 +110,27 @@ Auch die Überprüfung der Tatsache, ob ein:e Spieler:in angemeldet ist, oder ni
 
 Die letzte, aber nicht minder wichtige, Funktion der chat.js ist es, den Nachrichtenverkehr zwischen den Spieler:innen zu verwalten. Hierzu gehört neben dem Aufbereiten und Darstellen der schriftlichen Äußerungen, die allein dem Zwecke der Konversation dienen, auch das Erkennen und Analysieren von Befehlen zur Durchführung von Spielaktionen. Diese werden der REST-Architektur entsprechend in "GET-Befehle", "POST-Befehle" und "POSTPARAM-Befehle" (POST-Befehl mit zusätzlichen Parametern) unterteilt. Diese werden dann, wie im folggenden Beispiel dargestellt, über einen Promise an den Game-Service übermittelt und dort verarbeitet. 
 
- 
+`function makePostRequest(path){
+    return new Promise((resolve, reject) =>{
+        const options = {
+            hostname: 'localhost',
+            port: 3000,
+            path: path,
+            method: 'POST',
+        };
+        const req = http.request(options, res => {
+            retMsg = res.on('data', d => {
+                resolve(d.toString())
+            });
+        });
+        req.on('error', error => {
+            console.error(error);
+            reject(error)
+        });
+        
+        req.end();
+    })
+}`
 
 ### 4.2 Game
 
