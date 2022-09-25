@@ -1,1 +1,2 @@
-Alle Informationen zum Projekt und dessen Umsetzung findet ihr in der [Projektdokumentation](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation). Hier findet sich auch eine ausführliche [Anleitung](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation#teil-iii-anleitung), wie das Projekt aufgesetzt und verwendet werden kann.
+Die Projektdukumentation als Github Wiki findet ihr [hier](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/wiki/Dokumentation). 
+Die Dokumentation steht darüber hinaus auch als [PDF-Dokument](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/Dokumentation_f%C3%BCr_die_Projektarbeit.pdf) zur Verfügung.
