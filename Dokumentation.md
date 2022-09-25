@@ -110,7 +110,7 @@ Der Chat-Service enthält drei wichtige Komponenten. Neben dem Datenbank-Model f
 
 Auch die Überprüfung der Tatsache, ob ein:e Spieler:in angemeldet ist, oder nicht und eine entsprechende Reaktion werden in der chat.js geregelt. Trifft dies zu, so wird ihr/ihm das normale Frontend mit dem Chatsystem dargestellt. Ist sie/er jedoch noch nicht eingeloggt, oder es kam zu Fehlern beim Login, so wird sie/er zum Login weiter-, bzw. zurückgeleitet.
 
-Die letzte, aber nicht minder wichtige, Funktion der chat.js ist es, den Nachrichtenverkehr zwischen den Spieler:innen zu verwalten. Hierzu gehört neben dem Aufbereiten und Darstellen der schriftlichen Äußerungen, die allein dem Zwecke der Konversation dienen, auch das Erkennen und Analysieren von Befehlen zur Durchführung von Spielaktionen. Diese werden der REST-Architektur entsprechend in "GET-Befehle", "POST-Befehle" und "POSTPARAM-Befehle" (POST-Befehl mit zusätzlichen Parametern) unterteilt. Diese werden dann, wie im folggenden Beispiel dargestellt, über einen Promise an den Game-Service übermittelt und dort verarbeitet. 
+Die letzte, aber nicht minder wichtige, Funktion der chat.js ist es, den Nachrichtenverkehr zwischen den Spieler:innen zu verwalten. Hierzu gehört neben dem Aufbereiten und Darstellen der schriftlichen Äußerungen, die allein dem Zwecke der Konversation dienen, auch das Erkennen und Analysieren von Befehlen zur Durchführung von Spielaktionen. Diese werden der REST-Architektur entsprechend in "GET-Befehle", "POST-Befehle" und "POSTPARAM-Befehle" (POST-Befehl mit zusätzlichen Parametern) unterteilt. Diese werden dann, wie im folggenden Beispiel ([chat.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Chat/chat.js), Zeile 154 - 174) dargestellt, über einen Promise an den Game-Service übermittelt und dort verarbeitet. 
 
 ```
 function makePostRequest(path){
@@ -144,13 +144,31 @@ Das Game ist der Service, der die Spiellogik abbildet. Hier sind die entsprechen
 
 #### 4.2.2 Code
 
-* spieler.js: Userrepräsentation im Spiel (alle spielrelevanten Daten)
-* game.js:
-  * implemntiert express
-  * spielTisch Objekt als Herzstück
-    * alle wichtigen Funktionen und Werte bzgl Spielgeschehen
-    * anhand states: welcher Spieler ist dran?
-  * enthält Umsetzung der Spielfunktionen, die durch die Befehle aus chat.js aufgerufen werden.
+Der Game-Service besteht aus im Großen und Ganzen aus der [spieler.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Game/spieler.js) und der [game.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Game/game.js). Die spieler.js kann als Nutzerinnenrepräsentation als Spieler:in mit allen sielrelevanten Daten (bspw. Punktestand) betrachtet werden. 
+
+Die game.js implementiert zunächst express.js. Als eigentliches Herzstück enthält sie jedoch das Objekt "spielTisch", das wie der Name bereits vermuten lässt, alle wichtigen temporären Werte des Sielgeschehens verwaltet, beispielsweise die aktuellen Würfelzahlen oder die hierzu im Raum stehende Behauptung. Über States wird festgelegt, welche:r Spieler:in gerade an der Reihe ist.
+
+Auch die von der chat.js übermittelten Funktionen werden in der game.js verarbeitet. Im folgenden Codeblock ([game.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Game/game.js), Zeile 108 - 123) soll dargestellt werden, was im Game Service passiert, wenn ein:e Spieler:in im Chat den Befehl `/wuerfeln` aufruft.
+
+```
+game.post('/wuerfeln',(req,res)=>{
+  
+  if(req.body.spielername == spielTisch.aktSpieler.spielername){    
+    let x = wuerfelWerte[Math.floor((Math.random() * wuerfelWerte.length))]
+    console.log("wuerfel wert: "+x)
+  
+    spielTisch.setAktWuerfelWert(x)
+    res.status(200).send({"messageToOne": "Du hast "+ spielTisch.aktWuerfelWert + "gewürfelt",
+    "messageToAll": "Spieler "+spielTisch.aktSpieler.spielername+" würfelt gerade."})
+  }
+  else{
+    res.status(401).send({"messageToOne":"Du bist gerade nicht an der Reihe! "+ spielTisch.aktSpieler.spielername+ " ist an der Reihe!"})
+  }
+})
+```
+
+In der if-Abfrage wird zunächst überrüft, ob die/der Spieler:in überhaupt an der Reihe ist. Falls dies der Fall ist, wird "gewürfelt", also ein zufälliger Wert aus dem Array der möglichen Würfelergebnisse festgelegt und diese der/dem Spieler:in mitgeteilt; falls nicht (`else`), wird der/dem Spieler:in mitgeteilt, dass sie/er gerade nicht an der Reihe ist.
+
 
 ### 4.3 Google Login (extern)
 
