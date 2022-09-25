@@ -180,10 +180,7 @@ Der Google Login Service ist dafür zuständig, dass sich die Spieler:innen mit 
 
 ## 5. Kommunikation
 
-chat = socket
-Interaktionen = REST (message-based)
-
-+ Abb.3 von Abdu
+![Das Bild zeigt die Kommunikationswege innerhalb des Systems](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/communication.png)
 
 (Abbildung beschreiben)
 
