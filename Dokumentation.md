@@ -176,8 +176,6 @@ In der `if`-Abfrage wird zunächst überrüft, ob die/der Spieler:in überhaupt 
 
 Der Google Login Service ist dafür zuständig, dass sich die Spieler:innen mit ihrem Google Konto einloggen können. Der in dem Konto angegebene Vorname wird automatisch als Spielername im Chat verwendet. Es gibt bislang keine alternative Möglichkeit, sich auf dem System anzumelden.
 
-#### 4.3.2 Code
-
 ## 5. Kommunikation
 
 Während der Chat-Service socket-basiert kommuniziert, läuft die Kommunikation der zwischen Chat-Service und Game-Service über REST-Abfragen. Die Kommunkationsarchitektur des Systems wird in der folgenden Skizze dargestellt.
