@@ -180,9 +180,12 @@ Der Google Login Service ist dafür zuständig, dass sich die Spieler:innen mit 
 
 ## 5. Kommunikation
 
-![Das Bild zeigt die Kommunikationswege innerhalb des Systems](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/communication.png)
+Während der Chat-Service socket-basiert kommuniziert, läuft die Kommunikation der zwischen Chat-Service und Game-Service über REST-Abfragen. Die Kommunkationsarchitektur des Systems wird in der folgenden Skizze dargestellt.
 
-(Abbildung beschreiben)
+![Das Bild zeigt die Kommunikationswege innerhalb des Systems](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/wiki/communication.png)
+_Abb.3: Kommunikationswege_
+
+Zunächst loggt sich die/der Nutzer:in über den Google Login in das System ein, wobei die Login-Daten mit der Google-Datenbank abgeglichen werden. War der Login erfolgreich, wird ein User Objekt in der Mongoose Datenbank angelegt und die/der Nutzer:in zum Chat weitergeleitet. Sie/Er kann dann mit dem Chat interagieren und über den Chat das Spiel starten. Hierbei wird ein Spieler Objekt über die spieler.js im Game angelegt. Auch die Interaktion mit dem Game Service läuft für die/den Nutzer:in immer über den Chat-Service, der mit dem Game-Service kommuniziert.
 
 ---
 
