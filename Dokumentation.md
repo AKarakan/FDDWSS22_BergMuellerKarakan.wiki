@@ -167,7 +167,7 @@ game.post('/wuerfeln',(req,res)=>{
 })
 ```
 
-In der if-Abfrage wird zunächst überrüft, ob die/der Spieler:in überhaupt an der Reihe ist. Falls dies der Fall ist, wird "gewürfelt", also ein zufälliger Wert aus dem Array der möglichen Würfelergebnisse festgelegt und diese der/dem Spieler:in mitgeteilt; falls nicht (`else`), wird der/dem Spieler:in mitgeteilt, dass sie/er gerade nicht an der Reihe ist.
+In der `if`-Abfrage wird zunächst überrüft, ob die/der Spieler:in überhaupt an der Reihe ist. Falls dies der Fall ist, wird "gewürfelt", also ein zufälliger Wert aus dem Array der möglichen Würfelergebnisse festgelegt und diese der/dem Spieler:in mitgeteilt (alle anderen Sieler:innen erhalten hingegen nur den Hinweis, dass gerade gewürfelt wird); falls nicht (`else`), wird der/dem Spieler:in mitgeteilt, dass sie/er gerade nicht an der Reihe ist. 
 
 
 ### 4.3 Google Login (extern)
@@ -210,6 +210,19 @@ Behauptung anzweifeln | `/challenge` | -
 Punkte aller Spieler:innen anzeigen | `/aktPunkte` | - 
 
 Ein Sonderfall stellt der Befehl `/aktStand` dar, der alle aktuellen Werte, also Würfelzahlen und Spielerstatus, des Spieltischs zurückgibt. Dieser Befehl ist lediglich für debug-Zwecke gedacht und nicht für die Verwendugn im Spiel vorgesehen.
+
+---
+
+# Teil IV: Reflexion und Ausblick
+
+## 8. Rückblick 
+
+nicht umgesetzt
+- deployment
+- besseres Frontend
+
+## Ausblick
+- 
 
 ---
 
