@@ -112,11 +112,11 @@ Auch die Überprüfung der Tatsache, ob ein:e Spieler:in angemeldet ist, oder ni
 
 Die letzte, aber nicht minder wichtige, Funktion der chat.js ist es, den Nachrichtenverkehr zwischen den Spieler:innen zu verwalten. Hierzu gehört neben dem Aufbereiten und Darstellen der schriftlichen Äußerungen, die allein dem Zwecke der Konversation dienen, auch das Erkennen und Analysieren von Befehlen zur Durchführung von Spielaktionen. Diese werden der REST-Architektur entsprechend in "GET-Befehle", "POST-Befehle" und "POSTPARAM-Befehle" (POST-Befehl mit zusätzlichen Parametern) unterteilt. Diese werden dann, wie im folggenden Beispiel ([chat.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Chat/chat.js), Zeile 154 - 174) dargestellt, über einen Promise an den Game-Service übermittelt und dort verarbeitet. 
 
-```
+```javascript
 function makePostRequest(path){
     return new Promise((resolve, reject) =>{
         const options = {
-            hostname: 'localhost',
+            hostname: 'game',
             port: 3000,
             path: path,
             method: 'POST',
@@ -150,10 +150,10 @@ Die game.js implementiert zunächst express.js. Als eigentliches Herzstück enth
 
 Auch die von der chat.js übermittelten Funktionen werden in der game.js verarbeitet. Im folgenden Codeblock ([game.js](https://github.com/AKarakan/FDDWSS22_BergMuellerKarakan/blob/main/Game/game.js), Zeile 108 - 123) soll dargestellt werden, was im Game Service passiert, wenn ein:e Spieler:in im Chat den Befehl `/wuerfeln` aufruft.
 
-```
+```javascript
 game.post('/wuerfeln',(req,res)=>{
   
-  if(req.body.spielername == spielTisch.aktSpieler.spielername){    
+  if(req.body.spielerID == spielTisch.aktSpieler.token){    
     let x = wuerfelWerte[Math.floor((Math.random() * wuerfelWerte.length))]
     console.log("wuerfel wert: "+x)
   
